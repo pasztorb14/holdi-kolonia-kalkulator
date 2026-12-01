@@ -1,11 +1,11 @@
-/* SmallStep. service worker — v0.9.9
+/* SmallStep. service worker — v0.10.0
    Network-first for the app shell (index.html and /start/) so a new
    deploy shows up on the next visit. Cache-on-first-use for tex/,
    models/, walk/, audio/, fonts/, draco/, icons/ and start/ assets.
    Relative URLs so this works on GitHub Pages at
    /holdi-kolonia-kalkulator/ and on a local server.
 */
-const VERSION = "smallstep-v0.9.9";
+const VERSION = "smallstep-v0.10.0";
 const PRECACHE = [
   "./index.html",
   "./start/",
@@ -58,7 +58,7 @@ function isShell(url, request) {
 
 function isCachableAsset(url) {
   const p = url.pathname;
-  return /\/(tex|models|walk|audio|fonts|draco|icons|start)\//.test(p)
+  return /\/(tex|models|walk|audio|fonts|draco|icons|start|data)\//.test(p)
       || p.endsWith(".webmanifest")
       || p.endsWith("contact-config.js")
       || p.endsWith("offline-manifest.json");

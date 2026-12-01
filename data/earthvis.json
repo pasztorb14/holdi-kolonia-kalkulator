@@ -1,0 +1,134 @@
+{
+  "generated": "2026-12-01",
+  "samples": 3398,
+  "stepDays": 2,
+  "t0": "2007-09-15",
+  "t1": "2026-04-22",
+  "subLatMin": -6.87,
+  "subLatMax": 6.92,
+  "subLonMin": -8.07,
+  "subLonMax": 8.05,
+  "meanSubLat": 0.042,
+  "meanSubLon": -0.01,
+  "meanDistKm": 384993.0,
+  "earthAngDeg": 0.95,
+  "naz": 90,
+  "stepKm": 1.5,
+  "maxKm": 200.0,
+  "marginLim": 15.0,
+  "polarCompute": 512,
+  "globalCompute": [
+    1024,
+    512
+  ],
+  "sites": {
+    "sp": {
+      "frac": 0.5129,
+      "margin": 0.07
+    },
+    "shack": {
+      "frac": 0.0,
+      "margin": -21.83
+    },
+    "ridge": {
+      "frac": 0.4556,
+      "margin": -0.76
+    },
+    "malap": {
+      "frac": 0.7345,
+      "margin": 4.57
+    },
+    "a3cab": {
+      "frac": 0.6825,
+      "margin": 3.58
+    },
+    "a3haw": {
+      "frac": 0.0,
+      "margin": -7.19
+    },
+    "a3mal": {
+      "frac": 0.9979,
+      "margin": 7.05
+    },
+    "a3mmp": {
+      "frac": 1.0,
+      "margin": 7.21
+    },
+    "a3mm": {
+      "frac": 0.8458,
+      "margin": 5.83
+    },
+    "a3nr1": {
+      "frac": 0.4476,
+      "margin": -0.57
+    },
+    "a3nr2": {
+      "frac": 0.6557,
+      "margin": 3.45
+    },
+    "a3dg2": {
+      "frac": 0.472,
+      "margin": -0.73
+    },
+    "a3sla": {
+      "frac": 0.4067,
+      "margin": -1.75
+    },
+    "ap11": {
+      "frac": 1.0,
+      "margin": 65.97
+    },
+    "ap12": {
+      "frac": 1.0,
+      "margin": 66.17
+    },
+    "ap14": {
+      "frac": 1.0,
+      "margin": 72.17
+    },
+    "ap15": {
+      "frac": 1.0,
+      "margin": 55.2
+    },
+    "ap16": {
+      "frac": 1.0,
+      "margin": 72.38
+    },
+    "ap17": {
+      "frac": 1.0,
+      "margin": 48.13
+    },
+    "imb": {
+      "frac": 1.0,
+      "margin": 54.13
+    },
+    "tra": {
+      "frac": 1.0,
+      "margin": 56.42
+    },
+    "ser": {
+      "frac": 1.0,
+      "margin": 57.37
+    },
+    "fri": {
+      "frac": 1.0,
+      "margin": 32.97
+    },
+    "pro": {
+      "frac": 1.0,
+      "margin": 30.48
+    },
+    "cri": {
+      "frac": 1.0,
+      "margin": 29.4
+    },
+    "nub": {
+      "frac": 1.0,
+      "margin": 63.08
+    },
+    "fec": {
+      "frac": 1.0,
+      "margin": 37.49
+    }
+  }
+}
